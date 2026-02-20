@@ -1,1 +1,1 @@
-# odin-recipes
+this is a brief list of frecipes I used to make while in London. I will demostrate with nthis project my basic skills using HTML.
